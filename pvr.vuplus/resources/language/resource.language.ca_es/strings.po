@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2025-07-28 01:39+0000\n"
+"PO-Revision-Date: 2026-12-10 01:07+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-vuplus/ca_es/>\n"
 "Language: ca_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi's frontend for Enigma2 based set-top boxes"
@@ -35,13 +35,13 @@ msgstr "Això és programari inestable! Els autors no són de cap manera respons
 #. label: Connection - host
 msgctxt "#30000"
 msgid "Enigma2 hostname or IP address"
-msgstr ""
+msgstr "Nom d'amfitrió o adreça IP de l'Enigma2"
 
 # empty string with id 30001
 #. label: Connection - streamport
 msgctxt "#30002"
 msgid "Streaming port"
-msgstr ""
+msgstr "Port de transmissió"
 
 #. label: Connection - user
 msgctxt "#30003"
@@ -66,38 +66,38 @@ msgstr "Icones"
 #. label-group: General - Program Streams
 msgctxt "#30007"
 msgid "Program Streams"
-msgstr ""
+msgstr "Transmissions de programes"
 
 #. label: General - iconpath
 msgctxt "#30008"
 msgid "Icon path"
-msgstr ""
+msgstr "Camí de les icones"
 
 #. label-group: General - Update Interval
 msgctxt "#30009"
 msgid "Update Interval"
-msgstr ""
+msgstr "Interval d'actualització"
 
 # empty string with id 30010
 #. label: Timers - timerlistcleanup
 msgctxt "#30011"
 msgid "Automatic timerlist cleanup"
-msgstr ""
+msgstr "Neteja automàtica de la llista de temporitzadors"
 
 #. label: Connection - webport
 msgctxt "#30012"
 msgid "Web interface port"
-msgstr ""
+msgstr "Port de la interfície web"
 
 #. label: Channels - zap
 msgctxt "#30013"
 msgid "Zap before channelswitch (i.e. for single tuner boxes)"
-msgstr ""
+msgstr "Fes zàping abans de canviar de canal (p. ex., per a receptors d'un sol sintonitzador)"
 
 #. label: Channels - setprogramid
 msgctxt "#30014"
 msgid "Set program id for live channel or recorded streams"
-msgstr ""
+msgstr "Estableix l'identificador del programa per als canals en directe o les transmissions enregistrades"
 
 #. label: General - updateint
 msgctxt "#30015"
@@ -107,12 +107,12 @@ msgstr "Interval d'actualització"
 #. label: Channels - usegroupspecificnumbers
 msgctxt "#30016"
 msgid "Use bouquet specific channel numbers from backend"
-msgstr ""
+msgstr "Utilitza els números de canal específics del bouquet del dorsal"
 
 #. label: Recordings - onlycurrent
 msgctxt "#30017"
 msgid "Only use current recording path from backend"
-msgstr ""
+msgstr "Utilitza només el camí d'enregistrament actual del dorsal"
 
 #. label-category: general
 #. label-group: Channels
@@ -135,52 +135,52 @@ msgstr "Avançat"
 #. label: Recordings - recordingsrecursive
 msgctxt "#30022"
 msgid "Use recursive listing for recording locations"
-msgstr ""
+msgstr "Utilitza el llistat recursiu per a les ubicacions d'enregistrament"
 
 #. label: Timers - recordingpath
 msgctxt "#30023"
 msgid "New timer default recording folder"
-msgstr ""
+msgstr "Carpeta d'enregistrament predeterminada dels temporitzadors nous"
 
 #. label: Advanced - powerstatemode
 msgctxt "#30024"
 msgid "Send powerstate mode on addon exit"
-msgstr ""
+msgstr "Envia el mode d'estat d'energia en sortir del complement"
 
 #. label: Channels - tvgroupmode
 msgctxt "#30025"
 msgid "TV bouquet fetch mode"
-msgstr ""
+msgstr "Mode d'obtenció dels bouquets de TV"
 
 #. label: Channels - onetvgroup
 msgctxt "#30026"
 msgid "TV bouquet 1"
-msgstr ""
+msgstr "Bouquet de TV 1"
 
 #. label: General - onlinepicons
 msgctxt "#30027"
 msgid "Fetch picons from web interface"
-msgstr ""
+msgstr "Obtén els picons de la interfície web"
 
 #. label: Connection - use_secure
 msgctxt "#30028"
 msgid "Use secure HTTP (https)"
-msgstr ""
+msgstr "Utilitza HTTP segur (https)"
 
 #. label: Connection - autoconfig
 msgctxt "#30029"
 msgid "Enable automatic configuration for live streams"
-msgstr ""
+msgstr "Habilita la configuració automàtica per a les transmissions en directe"
 
 #. label: Recordings - keepfolders
 msgctxt "#30030"
 msgid "Keep folder structure for recordings"
-msgstr ""
+msgstr "Mantén l'estructura de carpetes dels enregistraments"
 
 #. label-group: EPG - Seasons and Episodes
 msgctxt "#30031"
 msgid "Seasons and Episodes"
-msgstr ""
+msgstr "Temporades i episodis"
 
 #. label-category: epg
 msgctxt "#30032"
@@ -190,37 +190,37 @@ msgstr "EPG"
 #. label: EPG - extractshowinfoenabled
 msgctxt "#30033"
 msgid "Extract season, episode and year info where possible"
-msgstr ""
+msgstr "Extreu la informació de temporada, episodi i any quan sigui possible"
 
 #. label: Timers - enableautotimers
 msgctxt "#30034"
 msgid "Enable autotimers"
-msgstr ""
+msgstr "Habilita els temporitzadors automàtics"
 
 #. label: General - usepiconseuformat
 msgctxt "#30035"
 msgid "Use picons.eu file format"
-msgstr ""
+msgstr "Utilitza el format de fitxer de picons.eu"
 
 #. label: Timers - enablegenrepeattimers
 msgctxt "#30036"
 msgid "Enable generate repeat timers"
-msgstr ""
+msgstr "Habilita la generació de temporitzadors repetits"
 
 #. label: EPG - logmissinggenremapping
 msgctxt "#30037"
 msgid "Log missing genre text mappings"
-msgstr ""
+msgstr "Registra les correspondències de text de gènere que manquen"
 
 #. label-group: Connection - Web Interface
 msgctxt "#30038"
 msgid "Web Interface"
-msgstr ""
+msgstr "Interfície web"
 
 #. label-group: Connection - Streaming
 msgctxt "#30039"
 msgid "Streaming"
-msgstr ""
+msgstr "Transmissió"
 
 #. label: Advanced - prependoutline
 msgctxt "#30040"
@@ -230,7 +230,7 @@ msgstr "Posa l'esquema argumental (p. ex. subtítols) abans del resum de la tram
 #. label: Advanced - streamreadchunksize
 msgctxt "#30041"
 msgid "Stream read chunk size"
-msgstr ""
+msgstr "Mida del tros de lectura de la transmissió"
 
 #. label - Advanced - prependoutline
 msgctxt "#30042"
@@ -255,27 +255,27 @@ msgstr "Sempre"
 #. label: EPG - extractshowinfofile
 msgctxt "#30046"
 msgid "Extract show info file"
-msgstr ""
+msgstr "Fitxer d'extracció de la informació dels programes"
 
 #. label-group: EPG - Rytec genre text Mappings
 msgctxt "#30047"
 msgid "Rytec genre text Mappings"
-msgstr ""
+msgstr "Correspondències de text de gènere de Rytec"
 
 #. label: EPG - rytecgenretextmapenabled
 msgctxt "#30048"
 msgid "Enable Rytec genre text mappings"
-msgstr ""
+msgstr "Habilita les correspondències de text de gènere de Rytec"
 
 #. label: EPG - rytecgenretextmapfile
 msgctxt "#30049"
 msgid "Rytec genre text mappings file"
-msgstr ""
+msgstr "Fitxer de correspondències de text de gènere de Rytec"
 
 #. label: Advanced - readtimeout
 msgctxt "#30050"
 msgid "Custom live TV timeout (0 to use default)"
-msgstr ""
+msgstr "Temps d'espera personalitzat de la TV en directe (0 per utilitzar el predeterminat)"
 
 #. label-group: Connection - Login
 msgctxt "#30051"
@@ -290,17 +290,17 @@ msgstr "Altres"
 #. label-group: EPG - Genre ID Mappings
 msgctxt "#30053"
 msgid "Genre ID Mappings"
-msgstr ""
+msgstr "Correspondències d'ID de gènere"
 
 #. label: EPG - genreidmapenabled
 msgctxt "#30054"
 msgid "Enable genre ID Mappings"
-msgstr ""
+msgstr "Habilita les correspondències d'ID de gènere"
 
 #. label: EPG - genreidmapfile
 msgctxt "#30055"
 msgid "Genre ID mappings file"
-msgstr ""
+msgstr "Fitxer de correspondències d'ID de gènere"
 
 #. label-group: Channels - TV
 msgctxt "#30056"
@@ -315,12 +315,12 @@ msgstr "Ràdio"
 #. label: Channels - radiogroupmode
 msgctxt "#30058"
 msgid "Radio bouquet fetch mode"
-msgstr ""
+msgstr "Mode d'obtenció dels bouquets de ràdio"
 
 #. label: Channels - oneradiogroup
 msgctxt "#30059"
 msgid "Radio bouquet 1"
-msgstr ""
+msgstr "Bouquet de ràdio 1"
 
 #. label-category: timeshift
 #. label-group: Timeshift - Timeshift
@@ -331,7 +331,7 @@ msgstr "Salts en el temps"
 #. label: Timeshift - enabletimeshift
 msgctxt "#30061"
 msgid "Enable timeshift"
-msgstr ""
+msgstr "Habilita els salts en el temps"
 
 #. label: Timeshift - timeshiftbufferpath
 msgctxt "#30062"
@@ -356,22 +356,22 @@ msgstr "Amb la pausa"
 #. label: Connection - use_secure_stream
 msgctxt "#30066"
 msgid "Use secure HTTP (https) for streams"
-msgstr ""
+msgstr "Utilitza HTTP segur (https) per a les transmissions"
 
 #. label: Connection - use_login_stream
 msgctxt "#30067"
 msgid "Use login for streams"
-msgstr ""
+msgstr "Utilitza l'inici de sessió per a les transmissions"
 
 #. label: Channels - tvfavouritesmode
 msgctxt "#30068"
 msgid "Fetch TV favourites bouquet"
-msgstr ""
+msgstr "Obtén el bouquet de preferits de TV"
 
 #. label: Channels - radiofavouritesmode
 msgctxt "#30069"
 msgid "Fetch radio favourites bouquet"
-msgstr ""
+msgstr "Obtén el bouquet de preferits de ràdio"
 
 #. label-category: recordings
 msgctxt "#30070"
@@ -392,113 +392,113 @@ msgstr "Temporitzadors"
 #. label: Timers - numgenrepeattimers
 msgctxt "#30073"
 msgid "Number of repeat timers to generate"
-msgstr ""
+msgstr "Nombre de temporitzadors repetits a generar"
 
 #. label-option: Channels - tvgroupmode
 #. label-option: Channels - radiogroupmode
 msgctxt "#30074"
 msgid "All bouquets"
-msgstr ""
+msgstr "Tots els bouquets"
 
 #. label-option: Channels - tvgroupmode
 #. label-option: Channels - radiogroupmode
 msgctxt "#30075"
 msgid "Some bouquets"
-msgstr ""
+msgstr "Alguns bouquets"
 
 #. label-option: Channels - tvfavouritesmode
 #. label-option: Channels - radiofavouritesmode
 msgctxt "#30076"
 msgid "As first bouquet"
-msgstr ""
+msgstr "Com a primer bouquet"
 
 #. label-option: Channels - tvfavouritesmode
 #. label-option: Channels - radiofavouritesmode
 msgctxt "#30077"
 msgid "As last bouquet"
-msgstr ""
+msgstr "Com a últim bouquet"
 
 #. label-option: Channels - tvgroupmode
 #. label-option: Channels - radiogroupmode
 msgctxt "#30078"
 msgid "Favourites bouquet"
-msgstr ""
+msgstr "Bouquet de preferits"
 
 #. application: ChannelGroups
 msgctxt "#30079"
 msgid "Favourites (TV)"
-msgstr ""
+msgstr "Preferits (TV)"
 
 #. application: ChannelGroups
 msgctxt "#30080"
 msgid "Favourites (Radio)"
-msgstr ""
+msgstr "Preferits (ràdio)"
 
 #. application: Client
 #. application: Admin
 msgctxt "#30081"
 msgid "unknown"
-msgstr ""
+msgstr "desconegut"
 
 #. application: Client
 msgctxt "#30082"
 msgid " (Not connected!)"
-msgstr ""
+msgstr " (No connectat!)"
 
 #. application: Client
 msgctxt "#30083"
 msgid "addon error"
-msgstr ""
+msgstr "error del complement"
 
 #. label: Recordings - keepfoldersomitlocation
 msgctxt "#30084"
 msgid "Omit location path from recording directory"
-msgstr ""
+msgstr "Omet el camí de la ubicació del directori d'enregistrament"
 
 #. label: Recordings - virtualfolders
 msgctxt "#30085"
 msgid "Group recordings into folders by title"
-msgstr ""
+msgstr "Agrupa els enregistraments en carpetes pel títol"
 
 #. label-category: backend
 msgctxt "#30086"
 msgid "Backend"
-msgstr ""
+msgstr "Dorsal"
 
 #. label-group: Backend - Recording Padding
 msgctxt "#30087"
 msgid "Recording Padding"
-msgstr ""
+msgstr "Temps extra dels enregistraments"
 
 #. label: Backend - globalstartpaddingstb
 msgctxt "#30088"
 msgid "Global start padding"
-msgstr ""
+msgstr "Temps extra global a l'inici"
 
 #. label: Backend - globalendpaddingstb
 msgctxt "#30089"
 msgid "Global end padding"
-msgstr ""
+msgstr "Temps extra global al final"
 
 #. label-group: Backend - Device Info
 msgctxt "#30090"
 msgid "Device Info"
-msgstr ""
+msgstr "Informació del dispositiu"
 
 #. label: Backend - webifversion
 msgctxt "#30091"
 msgid "WebIf version"
-msgstr ""
+msgstr "Versió de WebIf"
 
 #. label: Backend - autotimertagintags
 msgctxt "#30092"
 msgid "AutoTimer tag in timer tags"
-msgstr ""
+msgstr "Etiqueta d'AutoTimer a les etiquetes del temporitzador"
 
 #. label: Backend - autotimernameintags
 msgctxt "#30093"
 msgid "AutoTimer name in timer tags"
-msgstr ""
+msgstr "Nom de l'AutoTimer a les etiquetes del temporitzador"
 
 #. application: Admin
 msgctxt "#30094"
@@ -518,42 +518,42 @@ msgstr "Fals"
 #. label-option: Advanced - powerstatemode
 msgctxt "#30097"
 msgid "Standby"
-msgstr ""
+msgstr "En espera"
 
 #. label-option: Advanced - powerstatemode
 msgctxt "#30098"
 msgid "Deep standby"
-msgstr ""
+msgstr "En espera profunda"
 
 #. label-option: Advanced - powerstatemode
 msgctxt "#30099"
 msgid "Wakeup, then standby"
-msgstr ""
+msgstr "Desperta i després posa en espera"
 
 #. label: General - updatemode
 msgctxt "#30100"
 msgid "Update mode"
-msgstr ""
+msgstr "Mode d'actualització"
 
 #. label-option: General - updatemode
 msgctxt "#30101"
 msgid "Timers and recordings"
-msgstr ""
+msgstr "Temporitzadors i enregistraments"
 
 #. label-option: General - updatemode
 msgctxt "#30102"
 msgid "Timers only"
-msgstr ""
+msgstr "Només temporitzadors"
 
 #. label: General - useopenwebifpiconpath
 msgctxt "#30103"
 msgid "Use OpenWebIf picon path"
-msgstr ""
+msgstr "Utilitza el camí dels picons d'OpenWebIf"
 
 #. label: Advanced - tracedebug
 msgctxt "#30104"
 msgid "Enable trace logging in debug mode"
-msgstr ""
+msgstr "Habilita el registrament de traça en mode de depuració"
 
 #. label-group - EPG - Other
 msgctxt "#30105"
@@ -563,48 +563,48 @@ msgstr "Altres"
 #. label: EPG - epgdelayperchannel
 msgctxt "#30106"
 msgid "EPG update delay per channel"
-msgstr ""
+msgstr "Retard d'actualització de la guia per canal"
 
 #. label-group: Recordings - Recording EDLs (Edit Decision Lists)
 msgctxt "#30107"
 msgid "Recording EDLs (Edit Decision Lists)"
-msgstr ""
+msgstr "EDL dels enregistraments (llistes de decisions d'edició)"
 
 #. label: Recordings - enablerecordingedls
 msgctxt "#30108"
 msgid "Enable EDLs support"
-msgstr ""
+msgstr "Habilita la compatibilitat amb EDL"
 
 #. label: Recordings - edlpaddingstart
 msgctxt "#30109"
 msgid "EDL start time padding"
-msgstr ""
+msgstr "Temps extra a l'inici de l'EDL"
 
 #. label: Recordings - edlpaddingstop
 msgctxt "#30110"
 msgid "EDL stop time padding"
-msgstr ""
+msgstr "Temps extra al final de l'EDL"
 
 #. label: Advanced - debugnormal
 msgctxt "#30111"
 msgid "Enable debug logging in normal mode"
-msgstr ""
+msgstr "Habilita el registrament de depuració en mode normal"
 
 #. application: ChannelGroups
 msgctxt "#30112"
 msgid "Last Scanned (TV)"
-msgstr ""
+msgstr "Últim escaneig (TV)"
 
 #. application: ChannelGroups
 msgctxt "#30113"
 msgid "Last Scanned (Radio)"
-msgstr ""
+msgstr "Últim escaneig (ràdio)"
 
 #. label: Channels - excludelastscannedtv
 #. label: Channels - excludelastscannedradio
 msgctxt "#30114"
 msgid "Exclude last scanned bouquet"
-msgstr ""
+msgstr "Exclou el bouquet de l'últim escaneig"
 
 #. label: EPG - skipinitialepg
 msgctxt "#30115"
@@ -614,7 +614,7 @@ msgstr ""
 #. label: General - channelandgroupupdatemode
 msgctxt "#30116"
 msgid "Channels and groups update mode"
-msgstr ""
+msgstr "Mode d'actualització de canals i grups"
 
 #. label-option: General - channelandgroupupdatemode
 msgctxt "#30117"
@@ -624,203 +624,203 @@ msgstr "Inhabilitat"
 #. label-option: General - channelandgroupupdatemode
 msgctxt "#30118"
 msgid "Notify on UI and Log"
-msgstr ""
+msgstr "Notifica a la interfície i al registre"
 
 #. label-option: General - channelandgroupupdatemode
 msgctxt "#30119"
 msgid "Reload Channels and Groups"
-msgstr ""
+msgstr "Torna a carregar els canals i els grups"
 
 #. label: General - channelandgroupupdatehour
 msgctxt "#30120"
 msgid "Channels and groups update hour (24h)"
-msgstr ""
+msgstr "Hora d'actualització de canals i grups (24 h)"
 
 #. label: Connection - connectionchecktimeout
 msgctxt "#30121"
 msgid "Connection check timeout"
-msgstr ""
+msgstr "Temps d'espera de la comprovació de connexió"
 
 #. label: Connection - connectioncheckinterval
 msgctxt "#30122"
 msgid "Connection check interval"
-msgstr ""
+msgstr "Interval de comprovació de connexió"
 
 #. label: Timers - Autotimers
 msgctxt "#30123"
 msgid "Autotimers"
-msgstr ""
+msgstr "Temporitzadors automàtics"
 
 #. label: Timers - limitanychannelautotimers
 msgctxt "#30124"
 msgid "Limit 'Any Channel' autotimers to TV or Radio"
-msgstr ""
+msgstr "Limita els temporitzadors automàtics de «Qualsevol canal» a TV o ràdio"
 
 #. label: Timers - limitanychannelautotimerstogroups
 msgctxt "#30125"
 msgid "Limit to groups of original EPG channel"
-msgstr ""
+msgstr "Limita als grups del canal de la guia original"
 
 #. label: Channels - usestandardserviceref
 msgctxt "#30126"
 msgid "Use standard channel service reference"
-msgstr ""
+msgstr "Utilitza la referència de servei estàndard del canal"
 
 #. label: Recordings - storeextrarecordinginfo
 msgctxt "#30127"
 msgid "Store last played/play count on the backend"
-msgstr ""
+msgstr "Desa l'última reproducció i el nombre de reproduccions al dorsal"
 
 #. label: Recordings - sharerecordinglastplayed
 msgctxt "#30128"
 msgid "Share last played across:"
-msgstr ""
+msgstr "Comparteix l'última reproducció entre:"
 
 #. label-option: Recordings - sharerecordinglastplayed
 msgctxt "#30129"
 msgid "Kodi instances"
-msgstr ""
+msgstr "Instàncies de Kodi"
 
 #. label-option: Recordings - sharerecordinglastplayed
 msgctxt "#30130"
 msgid "Kodi/E2 instances"
-msgstr ""
+msgstr "Instàncies de Kodi/E2"
 
 #. label-option: Channels - tvgroupmode
 #. label-option: Channels - radiogroupmode
 msgctxt "#30131"
 msgid "Custom bouquets"
-msgstr ""
+msgstr "Bouquets personalitzats"
 
 #. label: Channels - customtvgroupsfile
 msgctxt "#30132"
 msgid "Custom TV bouquets file"
-msgstr ""
+msgstr "Fitxer de bouquets de TV personalitzats"
 
 #. label: Channels - customradiogroupsfile
 msgctxt "#30133"
 msgid "Custom Radio bouquets file"
-msgstr ""
+msgstr "Fitxer de bouquets de ràdio personalitzats"
 
 #. label: Channels - numtvgroups
 msgctxt "#30134"
 msgid "Number of TV bouquets"
-msgstr ""
+msgstr "Nombre de bouquets de TV"
 
 #. label: Channels - twotvgroup
 msgctxt "#30135"
 msgid "TV bouquet 2"
-msgstr ""
+msgstr "Bouquet de TV 2"
 
 #. label: Channels - threetvgroup
 msgctxt "#30136"
 msgid "TV bouquet 3"
-msgstr ""
+msgstr "Bouquet de TV 3"
 
 #. label: Channels - fourtvgroup
 msgctxt "#30137"
 msgid "TV bouquet 4"
-msgstr ""
+msgstr "Bouquet de TV 4"
 
 #. label: Channels - fivetvgroup
 msgctxt "#30138"
 msgid "TV bouquet 5"
-msgstr ""
+msgstr "Bouquet de TV 5"
 
 #. label: Channels - numradiogroups
 msgctxt "#30139"
 msgid "Number of radio bouquets"
-msgstr ""
+msgstr "Nombre de bouquets de ràdio"
 
 #. label: Channels - tworadiogroup
 msgctxt "#30140"
 msgid "Radio bouquet 2"
-msgstr ""
+msgstr "Bouquet de ràdio 2"
 
 #. label: Channels - threeradiogroup
 msgctxt "#30141"
 msgid "Radio bouquet 3"
-msgstr ""
+msgstr "Bouquet de ràdio 3"
 
 #. label: Channels - fourradiogroup
 msgctxt "#30142"
 msgid "Radio bouquet 4"
-msgstr ""
+msgstr "Bouquet de ràdio 4"
 
 #. label: Channels - fiveradiogroup
 msgctxt "#30143"
 msgid "Radio bouquet 5"
-msgstr ""
+msgstr "Bouquet de ràdio 5"
 
 #. label: Advanced - ignoredebug
 msgctxt "#30144"
 msgid "No addon debug logging in Kodi debug mode"
-msgstr ""
+msgstr "Sense registrament de depuració del complement en el mode de depuració de Kodi"
 
 #. label-group: Backend - Power Settings
 msgctxt "#30145"
 msgid "Power Settings"
-msgstr ""
+msgstr "Opcions d'energia"
 
 #. label: Backend - wakeonlanmac
 msgctxt "#30146"
 msgid "Wake On LAN MAC"
-msgstr ""
+msgstr "MAC de Wake On LAN"
 
 #. label: Timeshift - IPTV
 msgctxt "#30147"
 msgid "IPTV"
-msgstr ""
+msgstr "IPTV"
 
 #. label: Timeshift - timeshiftEnabled
 msgctxt "#30148"
 msgid "Enable timeshift for IPTV streams"
-msgstr ""
+msgstr "Habilita els salts en el temps per a les transmissions IPTV"
 
 #. label: Timeshift - useFFmpegReconnect
 msgctxt "#30149"
 msgid "Use FFmpeg http reconnect options if possible"
-msgstr ""
+msgstr "Utilitza les opcions de reconnexió HTTP de l'FFmpeg si és possible"
 
 #. label: Timeshift - useMpegtsForUnknownStreams
 msgctxt "#30150"
 msgid "Use mpegts MIME type for unknown streams"
-msgstr ""
+msgstr "Utilitza el tipus MIME mpegts per a les transmissions desconegudes"
 
 #. label: Timeshift - timeshiftFFmpegdirectSettings
 msgctxt "#30151"
 msgid "- Modify inputstream.ffmpegdirect settings..."
-msgstr ""
+msgstr "- Modifica la configuració d'inputstream.ffmpegdirect..."
 
 #. label: Channels - retrieveprovidername
 msgctxt "#30152"
 msgid "Retrieve provider name for channels"
-msgstr ""
+msgstr "Obtén el nom del proveïdor dels canals"
 
 #. label: Timeshift - enabletimeshiftdisklimit
 msgctxt "#30153"
 msgid "Enable timeshift disk limit"
-msgstr ""
+msgstr "Habilita el límit de disc dels salts en el temps"
 
 #. label: Timeshift - timeshiftdisklimit
 msgctxt "#30154"
 msgid "Timeshift disk limit"
-msgstr ""
+msgstr "Límit de disc dels salts en el temps"
 
 #. format-label: Timeshift - timeshiftdisklimit
 msgctxt "#30155"
 msgid "{0:.1f} GiB"
-msgstr ""
+msgstr "{0:.1f} GiB"
 
 #. label-group: Recordings - Recording Paths
 msgctxt "#30157"
 msgid "Recording Paths"
-msgstr ""
+msgstr "Camins d'enregistrament"
 
 #. label-group: Recordings - Recording Locations
 msgctxt "#30158"
 msgid "Recording Locations"
-msgstr ""
+msgstr "Ubicacions d'enregistrament"
 
 #. ##############
 #. application #
@@ -834,37 +834,37 @@ msgstr "Automàtic"
 #. application: Timers
 msgctxt "#30420"
 msgid "Once off timer (auto)"
-msgstr ""
+msgstr "Temporitzador d'un sol cop (automàtic)"
 
 #. application: Timers
 msgctxt "#30421"
 msgid "Once off timer (repeating)"
-msgstr ""
+msgstr "Temporitzador d'un sol cop (repetitiu)"
 
 #. application: Timers
 msgctxt "#30422"
 msgid "Once off timer (channel)"
-msgstr ""
+msgstr "Temporitzador d'un sol cop (canal)"
 
 #. application: Timers
 msgctxt "#30423"
 msgid "Repeating time/channel based"
-msgstr ""
+msgstr "Repetitiu basat en l'hora i el canal"
 
 #. application: Timers
 msgctxt "#30424"
 msgid "One time guide-based"
-msgstr ""
+msgstr "Un cop basat en la guia"
 
 #. application: Timers
 msgctxt "#30425"
 msgid "Repeating guide-based"
-msgstr ""
+msgstr "Repetitiu basat en la guia"
 
 #. application: Timers
 msgctxt "#30426"
 msgid "Auto guide-based"
-msgstr ""
+msgstr "Automàtic basat en la guia"
 
 #. label-option: Channels - tvfavouritesmode
 #. label-option: Channels - radiofavouritesmode
@@ -877,17 +877,17 @@ msgstr "Inhabilitat"
 #. application: Timers
 msgctxt "#30431"
 msgid "Record if EPG title differs"
-msgstr ""
+msgstr "Enregistra si el títol de la guia és diferent"
 
 #. application: Timers
 msgctxt "#30432"
 msgid "Record if EPG title and short description differs"
-msgstr ""
+msgstr "Enregistra si el títol i la descripció curta de la guia són diferents"
 
 #. application: Timers
 msgctxt "#30433"
 msgid "Record if EPG title and all descriptions differ"
-msgstr ""
+msgstr "Enregistra si el títol i totes les descripcions de la guia són diferents"
 
 # empty strings from id 30434 to 30513
 #. ################
@@ -896,48 +896,48 @@ msgstr ""
 #. notification: Client
 msgctxt "#30514"
 msgid "Timeshift buffer path does not exist"
-msgstr ""
+msgstr "El camí de la memòria intermèdia dels salts en el temps no existeix"
 
 #. notification: Enigma2
 msgctxt "#30515"
 msgid "Enigma2: Could not reach web interface"
-msgstr ""
+msgstr "Enigma2: no s'ha pogut accedir a la interfície web"
 
 #. notification: Enigma2
 msgctxt "#30516"
 msgid "Enigma2: No channel groups found"
-msgstr ""
+msgstr "Enigma2: no s'ha trobat cap grup de canals"
 
 #. notification: Enigma2
 msgctxt "#30517"
 msgid "Enigma2: No channels found"
-msgstr ""
+msgstr "Enigma2: no s'ha trobat cap canal"
 
 #. notification: Enigma2
 msgctxt "#30518"
 msgid "Enigma2: Channel group changes detected, please restart to load changes"
-msgstr ""
+msgstr "Enigma2: s'han detectat canvis en els grups de canals, reinicieu per carregar-los"
 
 #. notification: Enigma2
 msgctxt "#30519"
 msgid "Enigma2: Channel changes detected, please restart to load changes"
-msgstr ""
+msgstr "Enigma2: s'han detectat canvis en els canals, reinicieu per carregar-los"
 
 #. application: AutoTimer
 #. application: Timer
 msgctxt "#30520"
 msgid "Invalid Channel"
-msgstr ""
+msgstr "Canal no vàlid"
 
 #. notification: Enigma2
 msgctxt "#30521"
 msgid "Enigma2: Channel group changes detected, reloading..."
-msgstr ""
+msgstr "Enigma2: s'han detectat canvis en els grups de canals, s'estan tornant a carregar..."
 
 #. notification: Enigma2
 msgctxt "#30522"
 msgid "Enigma2: Channel changes detected, reloading..."
-msgstr ""
+msgstr "Enigma2: s'han detectat canvis en els canals, s'estan tornant a carregar..."
 
 # empty strings from id 30523 to 30599
 #. ############
@@ -947,136 +947,136 @@ msgstr ""
 #. help-category: connection
 msgctxt "#30600"
 msgid "This category cotains the settings for connecting to the Enigma2 device"
-msgstr ""
+msgstr "En aquesta categoria hi ha les opcions per connectar-se al dispositiu Enigma2"
 
 #. help: Connection - host
 msgctxt "#30601"
 msgid "The IP address or hostname of your enigma2 based set-top box."
-msgstr ""
+msgstr "L'adreça IP o el nom d'amfitrió del vostre descodificador basat en Enigma2."
 
 #. help: Connection - webport
 msgctxt "#30602"
 msgid "The port used to connect to the web interface."
-msgstr ""
+msgstr "El port que s'utilitza per connectar-se a la interfície web."
 
 #. help: Connection - use_secure
 msgctxt "#30603"
 msgid "Use https to connect to the web interface."
-msgstr ""
+msgstr "Utilitza https per connectar-se a la interfície web."
 
 #. help: Connection - user
 msgctxt "#30604"
 msgid "If the webinterface of the set-top box is protected with a username/password combination this needs to be set in this option."
-msgstr ""
+msgstr "Si la interfície web del descodificador està protegida amb una combinació de nom d'usuari i contrasenya, cal establir-la en aquesta opció."
 
 #. help: Connection - pass
 msgctxt "#30605"
 msgid "If the webinterface of the set-top box is protected with a username/password combination this needs to be set in this option."
-msgstr ""
+msgstr "Si la interfície web del descodificador està protegida amb una combinació de nom d'usuari i contrasenya, cal establir-la en aquesta opció."
 
 #. help: Connection - autoconfig
 msgctxt "#30606"
 msgid "When enabled the stream URL will be read from an M3U8 file. When disabled it is constructed based on the service reference of the channel. This option is rarely required and should not be enbaled unless you have a special use case. If viewing an IPTV Stream this option has no effect on those channels."
-msgstr ""
+msgstr "Si s'habilita, l'URL de la transmissió es llegeix d'un fitxer M3U8. Si s'inhabilita, es construeix a partir de la referència de servei del canal. Aquesta opció rarament és necessària i no s'hauria d'habilitar tret que tingueu un cas d'ús especial. Si mireu una transmissió IPTV, aquesta opció no té cap efecte en aquests canals."
 
 #. help: Connection - streamport
 msgctxt "#30607"
 msgid "This option defines the streaming port the set-top box uses to stream live tv. The default is 8001 which should be fine if the user did not define a custom port within the webinterface."
-msgstr ""
+msgstr "Aquesta opció defineix el port de transmissió que utilitza el descodificador per transmetre la TV en directe. El valor predeterminat és 8001, que hauria de funcionar si l'usuari no ha definit un port personalitzat a la interfície web."
 
 #. help: Connection - use_secure_stream
 msgctxt "#30608"
 msgid "Use https to connect to streams."
-msgstr ""
+msgstr "Utilitza https per connectar-se a les transmissions."
 
 #. help: Connection - use_login_stream
 msgctxt "#30609"
 msgid "Use the login username and password for streams."
-msgstr ""
+msgstr "Utilitza el nom d'usuari i la contrasenya d'inici de sessió per a les transmissions."
 
 #. help: Connection - connectionchecktimeout
 msgctxt "#30610"
 msgid "The value in seconds to wait for a connection check to complete before failure. Useful for tuning on older Enigma2 devices. Note, this setting should rarely need to be changed. It's more likely the `Connection check interval` setting will have the desired effect. Default is 30 seconds."
-msgstr ""
+msgstr "El temps en segons que s'espera que es completi una comprovació de connexió abans de considerar-la fallida. És útil per ajustar dispositius Enigma2 antics. Tingueu en compte que rarament caldrà canviar aquesta opció. És més probable que l'opció `Interval de comprovació de connexió` tingui l'efecte desitjat. El valor predeterminat és 30 segons."
 
 #. help: Connection - connectioncheckinterval
 msgctxt "#30611"
 msgid "The value in seconds to wait between connection checks. Useful for tuning on older Enigma2 devices. Default is 10 seconds."
-msgstr ""
+msgstr "El temps en segons que s'espera entre comprovacions de connexió. És útil per ajustar dispositius Enigma2 antics. El valor predeterminat és 10 segons."
 
 # empty strings from id 30612 to 30619
 #. help info - General
 #. help-category: general
 msgctxt "#30620"
 msgid "This category cotains the settings whivh generally need to be set by the user"
-msgstr ""
+msgstr "En aquesta categoria hi ha les opcions que normalment ha d'establir l'usuari"
 
 #. help: General - onlinepicons
 msgctxt "#30621"
 msgid "Fetch the picons straight from the Enigma 2 set-top box."
-msgstr ""
+msgstr "Obté els picons directament del descodificador Enigma 2."
 
 #. help: General - useopenwebifpiconpath
 msgctxt "#30622"
 msgid "Fetch the picon path from OpenWebIf instead of constructing from ServiceRef. Requires OpenWebIf 1.3.5 or higher. There is no effect if used on a lower version of OpenWebIf."
-msgstr ""
+msgstr "Obté el camí dels picons d'OpenWebIf en lloc de construir-lo a partir de la ServiceRef. Requereix OpenWebIf 1.3.5 o posterior. No té cap efecte si s'utilitza amb una versió anterior d'OpenWebIf."
 
 #. help: General - usepiconseuformat
 msgctxt "#30623"
 msgid "Assume all picons files fetched from the set-top box start with '1_1_1_' and end with '_0_0_0'."
-msgstr ""
+msgstr "Suposa que tots els fitxers de picons obtinguts del descodificador comencen per '1_1_1_' i acaben amb '_0_0_0'."
 
 #. help: General - iconpath
 msgctxt "#30624"
 msgid "In order to have Kodi display channel logos you have to copy the picons from your set-top box onto your OpenELEC machine. You then need to specify this path in this property."
-msgstr ""
+msgstr "Perquè Kodi mostri els logotips dels canals, heu de copiar els picons del descodificador a la vostra màquina OpenELEC. Després heu d'especificar aquest camí en aquesta propietat."
 
 #. help: General - updateint
 msgctxt "#30625"
 msgid "As the set-top box can also be used to modify timers, delete recordings etc. and the set-top box does not notify the Kodi installation, the addon needs to regularly check for updates (new channels, new/changed/deletes timers, deleted recordings, etc.) This property defines how often the addon checks for updates. Please note that updating the recordings frequently can keep your receiver and it's harddisk from entering standby automatically."
-msgstr ""
+msgstr "Com que el descodificador també es pot utilitzar per modificar temporitzadors, eliminar enregistraments, etc., i no avisa la instal·lació de Kodi, el complement ha de comprovar periòdicament si hi ha actualitzacions (canals nous, temporitzadors nous, modificats o eliminats, enregistraments eliminats, etc.). Aquesta propietat defineix amb quina freqüència el complement comprova si hi ha actualitzacions. Tingueu en compte que actualitzar els enregistraments sovint pot impedir que el receptor i el seu disc dur entrin automàticament en mode d'espera."
 
 #. help: General - updatemode
 msgctxt "#30626"
 msgid "The mode used when the update interval is reached. Note that if there is any timer change detected a recordings update will always occur regardless of the update mode. Choose from one of the following two modes: [B]Timers and Recordings[/B] Update all timers and recordings; [B]Timers only[/B] Only update the timers. If it's important to not spin up the HDD on your STB use this option. The HDD should then only spin up when a timer event occurs."
-msgstr ""
+msgstr "El mode que s'utilitza quan s'arriba a l'interval d'actualització. Tingueu en compte que, si es detecta cap canvi en els temporitzadors, sempre s'actualitzaran els enregistraments, independentment del mode d'actualització. Trieu un dels dos modes següents: [B]Temporitzadors i enregistraments[/B] Actualitza tots els temporitzadors i enregistraments; [B]Només temporitzadors[/B] Actualitza només els temporitzadors. Utilitzeu aquesta opció si és important que el disc dur del descodificador no s'engegui. Aleshores, el disc dur només s'hauria d'engegar quan es produeixi un esdeveniment d'un temporitzador."
 
 #. help: General - channelandgroupupdatemode
 msgctxt "#30627"
 msgid "The mode used when the hour in the next settings is reached. Choose from one of the following three modes: [B]Disabled[/B] Never check for channel and group changes; [B]Notify on UI and Log[/B] Display a notice in the UI and log the fact that a change was detectetd[/B]; [B]Reload Channels and Groups[/B] Disconnect and reconnect with E2 device to reload channels only if a change is detected."
-msgstr ""
+msgstr "El mode que s'utilitza quan s'arriba a l'hora de l'opció següent. Trieu un dels tres modes següents: [B]Inhabilitat[/B] No comprovis mai si hi ha canvis en els canals i els grups; [B]Notifica a la interfície i al registre[/B] Mostra un avís a la interfície i registra que s'ha detectat un canvi[/B]; [B]Torna a carregar els canals i els grups[/B] Es desconnecta i es torna a connectar amb el dispositiu E2 per tornar a carregar els canals només si es detecta un canvi."
 
 #. help: General - channelandgroupupdatehour
 msgctxt "#30628"
 msgid "The hour of the day when the check for new channels should occur. Default is 4h as the Auto Bouquet Maker (ABM) on the E2 device defaults to 3AM."
-msgstr ""
+msgstr "L'hora del dia en què s'han de comprovar els canals nous. Per defecte són les 4 h, ja que l'Auto Bouquet Maker (ABM) del dispositiu E2 s'executa per defecte a les 3 h."
 
 #. help: Channels - setprogramid
 msgctxt "#30629"
 msgid "Some TV Providers (e.g. Nos - Portugal) using MPTS send extra program stream information. Setting the program id allows kodi to select the correct stream and therefore makes the channel/recording playable. Note that it takes approx 33% longer to open any stream with this option enabled."
-msgstr ""
+msgstr "Alguns proveïdors de TV (p. ex. Nos, de Portugal) que utilitzen MPTS envien informació addicional de la transmissió del programa. Si establiu l'identificador del programa, Kodi podrà seleccionar la transmissió correcta i, per tant, el canal o l'enregistrament es podrà reproduir. Tingueu en compte que, amb aquesta opció habilitada, obrir qualsevol transmissió triga aproximadament un 33 % més."
 
 # empty strings from id 30630 to 30639
 #. help info - Channels
 #. help-category: channels
 msgctxt "#30640"
 msgid "This category cotains the settings for channels. When changing bouquets you may need to clear the channel cache to the settings to take effect. You can do this by going to the following in Kodi settings: 'Settings->PVR & Live TV->General->Clear cache'."
-msgstr ""
+msgstr "Aquesta categoria conté la configuració dels canals. Quan canvieu de bouquets, potser haureu de netejar la memòria cau dels canals perquè la configuració tingui efecte. Podeu fer-ho des de la configuració de Kodi: 'Configuració->PVR i TV en directe->General->Neteja la memòria cau'."
 
 #. help: Channels - usestandardserviceref
 msgctxt "#30641"
 msgid "Usually service reference's for the channels are in a standard format like '1:0:1:27F6:806:2:11A0000:0:0:0:'. On occasion depending on provider they can be extended with some text e.g. '1:0:1:27F6:806:2:11A0000:0:0:0::UTV' or '1:0:1:27F6:806:2:11A0000:0:0:0::UTV + 1'. If this option is enabled then all read service reference's will be read as standard. This is default behaviour. Functionality like autotimers will always convert to a standard reference."
-msgstr ""
+msgstr "Normalment, les referències de servei dels canals tenen un format estàndard com '1:0:1:27F6:806:2:11A0000:0:0:0:'. De vegades, segons el proveïdor, s'hi pot afegir text, p. ex. '1:0:1:27F6:806:2:11A0000:0:0:0::UTV' o '1:0:1:27F6:806:2:11A0000:0:0:0::UTV + 1'. Si habiliteu aquesta opció, totes les referències de servei es llegiran com a estàndard. Aquest és el comportament per defecte. Les funcionalitats com els temporitzadors automàtics sempre convertiran la referència a una d'estàndard."
 
 #. help: Channels - zap
 msgctxt "#30642"
 msgid "When using the addon with a single tuner box it may be necessary that the addon needs to be able to zap to another channel on the set-top box. If this option is enabled each channel switch in Kodi will also result in a channel switch on the set-top box. Please note that [B]allow channel switching[/B] needs to be enabled in the webinterface on the set-top box."
-msgstr ""
+msgstr "Si utilitzeu el complement amb un descodificador d'un sol sintonitzador, pot ser necessari que el complement pugui canviar de canal al descodificador. Si habiliteu aquesta opció, cada canvi de canal a Kodi també canviarà el canal al descodificador. Tingueu en compte que cal habilitar [B]allow channel switching[/B] a la interfície web del descodificador."
 
 #. help: Channels - tvgroupmode
 msgctxt "#30643"
 msgid "Choose from one of the following three modes: [B]All bouquets[/B] Fetch all TV bouquets from the set-top box; [B]Some bouquets[/B] Only fetch the bouquets specified in the next options; [B]Favourites group[/B] Only fetch the system bouquet for TV favourites; [B]Custom groups[/B] Fetch a set of bouquets from the Set-top box whose names are loaded from an XML file."
-msgstr ""
+msgstr "Trieu un dels modes següents: [B]Tots els bouquets[/B] Obté tots els bouquets de TV del descodificador; [B]Alguns bouquets[/B] Obté només els bouquets especificats a les opcions següents; [B]Grup de preferits[/B] Obté només el bouquet del sistema per als preferits de TV; [B]Grups personalitzats[/B] Obté del descodificador un conjunt de bouquets els noms dels quals es carreguen d'un fitxer XML."
 
 #. help: Channels - onetvgroup
 #. help: Channels - twotvgroup
@@ -1085,22 +1085,22 @@ msgstr ""
 #. help: Channels - fivetvgroup
 msgctxt "#30644"
 msgid "If the previous option has been has been set to 'Some bouquets' you need to specify a TV bouquet to be fetched from the set-top box. Please note that this is the bouquet-name as shown on the set-top box (i.e. 'Favourites (TV)'). This setting is case-sensitive."
-msgstr ""
+msgstr "Si l'opció anterior s'ha establert a 'Alguns bouquets', heu d'especificar un bouquet de TV que s'obtindrà del descodificador. Tingueu en compte que és el nom del bouquet tal com es mostra al descodificador (p. ex. 'Favourites (TV)'). Aquesta opció distingeix entre majúscules i minúscules."
 
 #. help: Channels - tvfavouritesmode
 msgctxt "#30645"
 msgid "If the fetch mode is 'All bouquets' or 'Some bouquets' depending on your Enigma2 image you may need to explicitly fetch favourites if you require them. The options are: [B]Disabled[/B] Don't explicitly fetch TV favourites; [B]As first bouquet[/B] Explicitly fetch them as the first bouquet; [B]As last bouquet[/B] Explicitly fetch them as the last bouquet."
-msgstr ""
+msgstr "Si el mode d'obtenció és 'Tots els bouquets' o 'Alguns bouquets', segons la vostra imatge d'Enigma2 potser haureu d'obtenir els preferits explícitament si els voleu. Les opcions són: [B]Inhabilitat[/B] No obtinguis explícitament els preferits de TV; [B]Com a primer bouquet[/B] Obtén-los explícitament com a primer bouquet; [B]Com a últim bouquet[/B] Obtén-los explícitament com a últim bouquet."
 
 #. help: Channels - excludelastscannedtv
 msgctxt "#30646"
 msgid "Last scanned is a system bouquet containing all the TV and Radio channels found in the last scan. Any TV channels found in the Last Scanned bouquet can be displayed as a group called 'Last Scanned (TV)' in Kodi. For TV this group is excluded by default. Disable this option to exclude this group. Note that if no TV groups are loaded the Last Scanned group for TV will be loaded by default regardless of this setting."
-msgstr ""
+msgstr "Last Scanned és un bouquet del sistema que conté tots els canals de TV i de ràdio trobats a l'últim escaneig. Els canals de TV trobats al bouquet Last Scanned es poden mostrar a Kodi com un grup anomenat 'Últim escaneig (TV)'. Per a la TV, aquest grup s'exclou per defecte. Inhabiliteu aquesta opció per excloure aquest grup. Tingueu en compte que, si no es carrega cap grup de TV, el grup de l'últim escaneig de TV es carregarà per defecte independentment d'aquesta opció."
 
 #. help: Channels - radiogroupmode
 msgctxt "#30647"
 msgid "Choose from one of the following three modes: [B]All bouquets[/B] Fetch all Radio bouquets from the set-top box[/B]; [B]Some bouquets[/B] Only fetch the bouquets specified in the next options; [B]Favourites group[/B] Only fetch the system bouquet for Radio favourites; [B]Custom groups[/B] Fetch a set of bouquets from the Set-top box whose names are loaded from an XML file."
-msgstr ""
+msgstr "Trieu un dels modes següents: [B]Tots els bouquets[/B] Obté tots els bouquets de ràdio del descodificador[/B]; [B]Alguns bouquets[/B] Obté només els bouquets especificats a les opcions següents; [B]Grup de preferits[/B] Obté només el bouquet del sistema per als preferits de ràdio; [B]Grups personalitzats[/B] Obté del descodificador un conjunt de bouquets els noms dels quals es carreguen d'un fitxer XML."
 
 #. help: Channels - oneradiogroup
 #. help: Channels - tworadiogroup
@@ -1109,94 +1109,94 @@ msgstr ""
 #. help: Channels - fiveradiogroup
 msgctxt "#30648"
 msgid "If the previous option has been has been set to 'Some bouquets' you need to specify a Radio bouquet to be fetched from the set-top box. Please note that this is the bouquet-name as shown on the set-top box (i.e. 'Favourites (Radio)'). This setting is case-sensitive."
-msgstr ""
+msgstr "Si l'opció anterior s'ha establert a 'Alguns bouquets', heu d'especificar un bouquet de ràdio que s'obtindrà del descodificador. Tingueu en compte que és el nom del bouquet tal com es mostra al descodificador (p. ex. 'Favourites (Radio)'). Aquesta opció distingeix entre majúscules i minúscules."
 
 #. help: Channels - radiofavouritesmode
 msgctxt "#30649"
 msgid "If the fetch mode is 'All bouquets' or 'Some bouquets' depending on your Enigma2 image you may need to explicitly fetch favourites if you require them. The options are: [B]Disabled[/B] Don't explicitly fetch Radio favourites; [B]As first bouquet[/B] Explicitly fetch them as the first bouquet; [B]As last bouquet[/B] Explicitly fetch them as the last bouquet."
-msgstr ""
+msgstr "Si el mode d'obtenció és 'Tots els bouquets' o 'Alguns bouquets', segons la vostra imatge d'Enigma2 potser haureu d'obtenir els preferits explícitament si els voleu. Les opcions són: [B]Inhabilitat[/B] No obtinguis explícitament els preferits de ràdio; [B]Com a primer bouquet[/B] Obtén-los explícitament com a primer bouquet; [B]Com a últim bouquet[/B] Obtén-los explícitament com a últim bouquet."
 
 #. help: Channels - excludelastscannedradio
 msgctxt "#30650"
 msgid "Last scanned is a system bouquet containing all the TV and Radio channels found in the last scan. Any Radio channels found in the Last Scanned bouquet can be displayed as a group called 'Last Scanned (Radio)' in Kodi. For Radio this group is excluded by default. Disable this option to show this group."
-msgstr ""
+msgstr "Last Scanned és un bouquet del sistema que conté tots els canals de TV i de ràdio trobats a l'últim escaneig. Els canals de ràdio trobats al bouquet Last Scanned es poden mostrar a Kodi com un grup anomenat 'Últim escaneig (Ràdio)'. Per a la ràdio, aquest grup s'exclou per defecte. Inhabiliteu aquesta opció per mostrar aquest grup."
 
 #. help: Channels - customtvgroupsfile
 msgctxt "#30651"
 msgid "The file used to load the custom TV bouquets (groups). If no groups can be matched the channel list will default to 'Last Scanned (TV)'. The default file is `customTVGroups-example.xml`."
-msgstr ""
+msgstr "El fitxer que s'utilitza per carregar els bouquets (grups) de TV personalitzats. Si no coincideix cap grup, la llista de canals serà per defecte 'Últim escaneig (TV)'. El fitxer per defecte és `customTVGroups-example.xml`."
 
 #. help: Channels - customradiogroupsfile
 msgctxt "#30652"
 msgid "The file used to load the custom Radio bouquets (groups). If no groups can be matched the channel list will default to 'Last Scanned (Radio)'. The default file is `customRadioGroups-example.xml`."
-msgstr ""
+msgstr "El fitxer que s'utilitza per carregar els bouquets (grups) de ràdio personalitzats. Si no coincideix cap grup, la llista de canals serà per defecte 'Últim escaneig (Ràdio)'. El fitxer per defecte és `customRadioGroups-example.xml`."
 
 #. help: Channels - numtvgroups
 msgctxt "#30653"
 msgid "The number of TV bouquets to load when `Some bouquets` is the selected fetch mode. Up to 5 can be chosen. If more than 5 are required the 'Custom bouquets' fetch mode should be used instead."
-msgstr ""
+msgstr "El nombre de bouquets de TV que es carregaran quan el mode d'obtenció seleccionat és `Alguns bouquets`. Se'n poden triar fins a 5. Si en calen més de 5, cal utilitzar el mode d'obtenció 'Bouquets personalitzats'."
 
 #. help: Channels - numradiogroups
 msgctxt "#30654"
 msgid "The number of Radio bouquets to load when `Some bouquets` is the selected fetch mode. Up to 5 can be chosen. If more than 5 are required the 'Custom bouquets' fetch mode should be used instead."
-msgstr ""
+msgstr "El nombre de bouquets de ràdio que es carregaran quan el mode d'obtenció seleccionat és `Alguns bouquets`. Se'n poden triar fins a 5. Si en calen més de 5, cal utilitzar el mode d'obtenció 'Bouquets personalitzats'."
 
 #. help: Channels - usegroupspecificnumbers
 msgctxt "#30655"
 msgid "If this option is enabled then each group in kodi will match the exact channel numbers used on the backend bouquets. If disabled (default) each channel will only have a single backend channel number (first occurence when loaded)."
-msgstr ""
+msgstr "Si habiliteu aquesta opció, cada grup de Kodi farà servir exactament els números de canal dels bouquets del dorsal. Si està inhabilitada (per defecte), cada canal només tindrà un número de canal del dorsal (la primera aparició en carregar-se)."
 
 #. help: Channels - retrieveprovidername
 msgctxt "#30656"
 msgid "Retrieve provider name from the backend when fetching channels. Default is enabled but disabling can speed up fetch times on older devices."
-msgstr ""
+msgstr "Obté el nom del proveïdor del dorsal en obtenir els canals. Està habilitat per defecte, però inhabilitar-lo pot accelerar l'obtenció en dispositius antics."
 
 # empty strings from id 30657 to 30659
 #. help info - EPG
 #. help-category: epg
 msgctxt "#30660"
 msgid "This category cotains the settings for EPG (Electronic Programme Guide). Excluding logging missing genre text mappings all other options will require clearing the EPG cache to take effect. This can be done by going to 'Settings->PVR & Live TV->Guide->Clear cache' in Kodi after the addon restarts."
-msgstr ""
+msgstr "Aquesta categoria conté la configuració de l'EPG (guia electrònica de programació). Excepte el registre de les correspondències de text de gènere que falten, totes les altres opcions requereixen netejar la memòria cau de l'EPG perquè tinguin efecte. Es pot fer des de 'Configuració->PVR i TV en directe->Guia->Neteja la memòria cau' a Kodi un cop s'hagi reiniciat el complement."
 
 #. help: EPG - extractshowinfoenabled
 msgctxt "#30661"
 msgid "Check the description fields in the EPG data and attempt to extract season, episode and year info where possible. In addtion can also extract properties like new, live and premiere info."
-msgstr ""
+msgstr "Comprova els camps de descripció de les dades de l'EPG i intenta extreure'n la temporada, l'episodi i l'any quan sigui possible. A més, també pot extreure propietats com ara si és nou, en directe o una estrena."
 
 #. help: EPG - extractshowinfofile
 msgctxt "#30662"
 msgid "The config used to extract season, episode and year information. The default file is `English-ShowInfo.xml`."
-msgstr ""
+msgstr "La configuració que s'utilitza per extreure la informació de temporada, episodi i any. El fitxer per defecte és `English-ShowInfo.xml`."
 
 #. help: EPG - genreidmapenabled
 msgctxt "#30663"
 msgid "If the genre IDs sent with EPG data from your set-top box are not using the DVB standard, map from these to the DVB standard IDs. Sky UK for instance uses OpenTV, in that case without this option set the genre colouring and text would be incorrect in Kodi."
-msgstr ""
+msgstr "Si els identificadors de gènere que el descodificador envia amb les dades de l'EPG no segueixen l'estàndard DVB, aquesta opció els fa correspondre amb els identificadors estàndard DVB. Sky UK, per exemple, utilitza OpenTV; en aquest cas, sense aquesta opció, el color i el text dels gèneres serien incorrectes a Kodi."
 
 #. help: EPG - genreidmapfile
 msgctxt "#30664"
 msgid "The config used to map set-top box EPG genre IDs to DVB standard IDs. The default file is `Sky-UK.xml`."
-msgstr ""
+msgstr "La configuració que s'utilitza per fer correspondre els identificadors de gènere de l'EPG del descodificador amb els identificadors estàndard DVB. El fitxer per defecte és `Sky-UK.xml`."
 
 #. help: EPG - rytecgenretextmapenabled
 msgctxt "#30665"
 msgid "If you use Rytec XMLTV EPG data this option can be used to map the text genres to DVB standard IDs."
-msgstr ""
+msgstr "Si utilitzeu dades d'EPG XMLTV de Rytec, aquesta opció permet fer correspondre els gèneres en text amb els identificadors estàndard DVB."
 
 #. help: EPG - rytecgenretextmapfile
 msgctxt "#30666"
 msgid "The config used to map Rytec Genre Text to DVB IDs. The default file is `Rytec-UK-Ireland.xml`."
-msgstr ""
+msgstr "La configuració que s'utilitza per fer correspondre el text de gènere de Rytec amb els identificadors DVB. El fitxer per defecte és `Rytec-UK-Ireland.xml`."
 
 #. help: EPG - logmissinggenremapping
 msgctxt "#30667"
 msgid "If you would like missing genre mappings to be logged so you can report them enable this option. Note: any genres found that don't have a mapping will still be extracted and sent to Kodi as strings. Currently genres are extracted by looking for text between square brackets, e.g. [B]TV Drama[/B], or for major, minor genres using a dot (.) to separate [B]TV Drama. Soap Opera[/B]"
-msgstr ""
+msgstr "Habiliteu aquesta opció si voleu que es registrin les correspondències de gènere que falten per poder informar-ne. Nota: els gèneres trobats que no tinguin correspondència s'extrauran igualment i s'enviaran a Kodi com a cadenes. Actualment, els gèneres s'extreuen cercant el text entre claudàtors, p. ex. [B]TV Drama[/B], o, per a gèneres principals i secundaris, separats amb un punt (.) [B]TV Drama. Soap Opera[/B]"
 
 #. help: EPG - epgdelayperchannel
 msgctxt "#30668"
 msgid "For older Enigma2 devices EPG updates can effect streaming quality (such as buffer timeouts). A delay of between 250ms and 5000ms can be introduced to improve quality. Only recommended for older devices. Choose the lowest value that avoids buffer timeouts."
-msgstr ""
+msgstr "En dispositius Enigma2 antics, les actualitzacions de l'EPG poden afectar la qualitat de la transmissió (com ara esgotaments del temps de la memòria intermèdia). Es pot introduir un retard d'entre 250 ms i 5000 ms per millorar la qualitat. Només es recomana per a dispositius antics. Trieu el valor més baix que eviti els esgotaments del temps de la memòria intermèdia."
 
 #. help: EPG - skipinitialepg
 msgctxt "#30669"
@@ -1208,111 +1208,111 @@ msgstr ""
 #. help-category: recordings
 msgctxt "#30680"
 msgid "This category cotains the settings for recordings"
-msgstr ""
+msgstr "Aquesta categoria conté la configuració dels enregistraments"
 
 #. help: Recordings - storeextrarecordinginfo
 msgctxt "#30681"
 msgid "Store last played position and count on the backend so they can be shared across kodi instances. Only supported on OpenWebIf version 1.3.6+."
-msgstr ""
+msgstr "Desa l'última posició de reproducció i el recompte al dorsal perquè es puguin compartir entre instàncies de Kodi. Només és compatible amb OpenWebIf 1.3.6 o posterior."
 
 #. help: Recordings - sharerecordinglastplayed
 msgctxt "#30682"
 msgid "The options are: [B]Kodi instances[/B] Only use the value in kodi and will not affect last played on the E2 device; [B]Kodi/E2 instances[/B] Use the value across kodi and the E2 device so they stay in sync. Last played will be synced with the E2 device once every 5-10 minutes per recording if the PVR menus are in use. Note that only a single kodi instance is required to have this option enabled."
-msgstr ""
+msgstr "Les opcions són: [B]Instàncies de Kodi[/B] Utilitza el valor només a Kodi, sense afectar l'última reproducció al dispositiu E2; [B]Instàncies de Kodi/E2[/B] Utilitza el valor a Kodi i al dispositiu E2 perquè estiguin sincronitzats. L'última reproducció se sincronitzarà amb el dispositiu E2 un cop cada 5-10 minuts per enregistrament si s'utilitzen els menús del PVR. Tingueu en compte que només cal que una instància de Kodi tingui aquesta opció habilitada."
 
 #. help: Timers - recordingpath
 msgctxt "#30683"
 msgid "Per default the addon does not specify the recording folder in newly created timers, so the default set in the set-top box will be used. If you want to specify a different folder (i.e. because you want all recordings scheduled via Kodi to be stored in a separate folder), then you need to set this option."
-msgstr ""
+msgstr "Per defecte, el complement no especifica la carpeta d'enregistrament als temporitzadors nous, de manera que s'utilitza la predeterminada del descodificador. Si voleu especificar una carpeta diferent (p. ex. perquè voleu que tots els enregistraments programats des de Kodi es desin en una carpeta a part), heu d'establir aquesta opció."
 
 #. help: Recordings - onlycurrent
 msgctxt "#30684"
 msgid "If this option is not set the addon will fetch all available recordings from all configured paths from the set-top box. If this option is set then it will only list recordings that are stored within the 'current recording path' on the set-top box."
-msgstr ""
+msgstr "Si aquesta opció no està establerta, el complement obtindrà tots els enregistraments disponibles de tots els camins configurats al descodificador. Si està establerta, només llistarà els enregistraments desats al 'camí d'enregistrament actual' del descodificador."
 
 #. help: Recordings - keepfolders
 msgctxt "#30685"
 msgid "If enabled use the real path from the backend to dictate the folder structure."
-msgstr ""
+msgstr "Si està habilitat, utilitza el camí real del dorsal per determinar l'estructura de carpetes."
 
 #. help: Recordings - enablerecordingedls
 msgctxt "#30686"
 msgid "EDLs are used to define commericals etc. in recordings. If a tool like Comskip is used to generate EDL files enabling this will allow Kodi PVR to use them. E.g. if there is a file called 'my recording.ts' the EDL file should be call 'my recording.edl'. Note: enabling this setting has no effect if the files are not present."
-msgstr ""
+msgstr "Els EDL serveixen per definir anuncis, etc. als enregistraments. Si s'utilitza una eina com Comskip per generar fitxers EDL, habilitar aquesta opció permetrà que el PVR de Kodi els utilitzi. P. ex., si hi ha un fitxer anomenat 'my recording.ts', el fitxer EDL s'ha d'anomenar 'my recording.edl'. Nota: aquesta opció no té cap efecte si els fitxers no hi són."
 
 #. help: Recordings - edlpaddingstart
 msgctxt "#30687"
 msgid "Padding to use at an EDL stop. I.e. use a negative number to start the cut earlier and positive to start the cut later. Default 0."
-msgstr ""
+msgstr "Marge que s'aplica a l'inici d'un EDL. És a dir, utilitzeu un nombre negatiu per començar el tall abans i un de positiu per començar-lo més tard. Per defecte, 0."
 
 #. help: Recordings - edlpaddingstop
 msgctxt "#30688"
 msgid "Padding to use at an EDL stop. I.e. use a negative number to stop the cut earlier and positive to stop the cut later. Default 0."
-msgstr ""
+msgstr "Marge que s'aplica al final d'un EDL. És a dir, utilitzeu un nombre negatiu per acabar el tall abans i un de positiu per acabar-lo més tard. Per defecte, 0."
 
 #. help: Recordings - recordingsrecursive
 msgctxt "#30689"
 msgid "By default only the root of the location will be used to list recordings. When enabled the contents of child folders will be included."
-msgstr ""
+msgstr "Per defecte, només s'utilitza l'arrel de la ubicació per llistar els enregistraments. Si s'habilita, també s'inclourà el contingut de les subcarpetes."
 
 #. help: Recordings - keepfoldersomitlocation
 msgctxt "#30690"
 msgid "When using the folder structure from the backend omit the location path from the directory. Useful as it can remove the need to traverse unused folders each time recordings are accessed."
-msgstr ""
+msgstr "Quan s'utilitza l'estructura de carpetes del dorsal, omet el camí de la ubicació del directori. És útil perquè pot evitar haver de recórrer carpetes no utilitzades cada cop que s'accedeix als enregistraments."
 
 #. help: Recordings - virtualfolders
 msgctxt "#30691"
 msgid "Create a virtual structure grouping recordings with the same name into folders. Will be applied to all recordings unless keeping the folder structure on the backend. In that case it will only be applied to the recordings in the root of each recording location."
-msgstr ""
+msgstr "Crea una estructura virtual que agrupa en carpetes els enregistraments amb el mateix nom. S'aplicarà a tots els enregistraments, tret que es mantingui l'estructura de carpetes del dorsal. En aquest cas, només s'aplicarà als enregistraments de l'arrel de cada ubicació d'enregistrament."
 
 # empty strings from id 30692 to 30699
 #. help info - Timers
 #. help-category: timers
 msgctxt "#30700"
 msgid "This category cotains the settings for timers (regular and auto)"
-msgstr ""
+msgstr "Aquesta categoria conté la configuració dels temporitzadors (normals i automàtics)"
 
 #. help: Timers - enablegenrepeattimers
 msgctxt "#30701"
 msgid "Repeat timers will display as timer rules. Enabling this will make Kodi generate regular timers to match the repeat timer rules so the UI can show what's scheduled and currently recording for each repeat timer."
-msgstr ""
+msgstr "Els temporitzadors periòdics es mostraran com a regles del temporitzador. Si habiliteu aquesta opció, Kodi generarà temporitzadors normals que coincideixin amb les regles dels temporitzadors periòdics perquè la interfície pugui mostrar què hi ha programat i què s'està enregistrant per a cada temporitzador periòdic."
 
 #. help: Timers - numgenrepeattimers
 msgctxt "#30702"
 msgid "The number of Kodi PVR timers to generate."
-msgstr ""
+msgstr "El nombre de temporitzadors del PVR de Kodi que es generaran."
 
 #. help: Timers - timerlistcleanup
 msgctxt "#30703"
 msgid "If this option is set then the addon will send the command to delete completed timers from the set-top box after each update interval."
-msgstr ""
+msgstr "Si aquesta opció està establerta, el complement enviarà l'ordre d'eliminar els temporitzadors completats del descodificador després de cada interval d'actualització."
 
 #. help: Timers - enableautotimers
 msgctxt "#30704"
 msgid "When this is enabled there are some settings required on the set-top box to enable linking of AutoTimers (Timer Rules) to Timers in the Kodi UI. The addon attempts to set these automatically on boot."
-msgstr ""
+msgstr "Quan està habilitat, cal configurar algunes opcions al descodificador per permetre vincular els AutoTimers (regles del temporitzador) amb els temporitzadors de la interfície de Kodi. El complement intenta establir-les automàticament en iniciar-se."
 
 #. help: Timers - limitanychannelautotimers
 msgctxt "#30705"
 msgid "If last scanned groups are excluded attempt to limit new autotimers to either TV or Radio (dependent on channel used to create the autotimer). Note that if last scanned groups are enabled this is not possible and the setting will be ignored."
-msgstr ""
+msgstr "Si s'exclouen els grups de l'últim escaneig, intenta limitar els temporitzadors automàtics nous a TV o a ràdio (segons el canal utilitzat per crear el temporitzador automàtic). Tingueu en compte que, si els grups de l'últim escaneig estan habilitats, això no és possible i s'ignorarà aquesta opció."
 
 #. help: Timers - limitanychannelautotimerstogroups
 msgctxt "#30706"
 msgid "For the channel used to create the autotimer limit to channel groups that this channel is a member of."
-msgstr ""
+msgstr "Limita el temporitzador automàtic als grups de canals dels quals és membre el canal utilitzat per crear-lo."
 
 # empty strings from id 30707 to 30719
 #. help info - Timeshift
 #. help-category: timeshift
 msgctxt "#30720"
 msgid "This category cotains the settings for timeshift. Timeshifting allows you to pause live TV as well as move back and forward from your current position similar to playing back a recording. The buffer is deleted each time a channel is changed or stopped."
-msgstr ""
+msgstr "Aquesta categoria conté la configuració dels salts en el temps. Els salts en el temps us permeten posar en pausa la TV en directe i moure-us endavant i enrere des de la posició actual, de manera semblant a la reproducció d'un enregistrament. La memòria intermèdia s'elimina cada cop que es canvia de canal o s'atura."
 
 #. help: Timeshift - enabletimeshift
 msgctxt "#30721"
 msgid "What timeshift option do you want: [B]Disabled[/B] No timeshifting; [B]On Pause[/B] Timeshifting starts when a live stream is paused. E.g. you want to continue from where you were at after pausing; [B]On Playback[/B] Timeshifting starts when a live stream is opened. E.g. You can go to any point in the stream since it was opened."
-msgstr ""
+msgstr "Quina opció de salts en el temps voleu: [B]Inhabilitat[/B] Sense salts en el temps; [B]En pausar[/B] Els salts en el temps comencen quan es posa en pausa una transmissió en directe. P. ex., voleu continuar des d'on éreu després de posar en pausa; [B]En reproduir[/B] Els salts en el temps comencen quan s'obre una transmissió en directe. P. ex., podeu anar a qualsevol punt de la transmissió des que es va obrir."
 
 #. help: Timeshift - timeshiftbufferpath
 msgctxt "#30722"
@@ -1322,39 +1322,39 @@ msgstr ""
 #. help: Timeshift - timeshiftEnabled
 msgctxt "#30723"
 msgid "Enable the timeshift feature for IPTV streams using inputstream.ffmpegdirect. Note that this feature only works on playback and will ignore the timeshift mode used for regular channel playback."
-msgstr ""
+msgstr "Habilita la funció de salts en el temps per a les transmissions IPTV amb inputstream.ffmpegdirect. Tingueu en compte que aquesta funció només funciona en reproduir i ignorarà el mode de salts en el temps utilitzat per a la reproducció normal de canals."
 
 #. help: Timeshift - useFFmpegReconnect
 msgctxt "#30724"
 msgid "Note this can only apply to http/https streams that are processed by libavformat (e.g. M3u8/HLS)."
-msgstr ""
+msgstr "Tingueu en compte que això només s'aplica a les transmissions http/https processades per libavformat (p. ex. M3u8/HLS)."
 
 #. help: Timeshift - useMpegtsForUnknownStreams
 msgctxt "#30725"
 msgid "If the type of stream cannot be determined assume it's an MPEG TS stream."
-msgstr ""
+msgstr "Si no es pot determinar el tipus de transmissió, suposa que és una transmissió MPEG TS."
 
 #. help: Timeshift - timeshiftFFmpegdirectSettings
 msgctxt "#30726"
 msgid "Open settings dialog for inputstream.ffmpegdirect for modification of timeshift and other settings."
-msgstr ""
+msgstr "Obre el diàleg de configuració d'inputstream.ffmpegdirect per modificar els salts en el temps i altres opcions."
 
 #. help: Timeshift - enabletimeshiftdisklimit
 msgctxt "#30727"
 msgid "For devices with limited disk space a limit in Gigabytes can be set whereby timeshift will be switched off and playback will return to the live stream. Note that for timeshift on playback it will not be possible to timeshift again until a stream is restarted once this limit is reached."
-msgstr ""
+msgstr "Per a dispositius amb poc espai de disc, es pot establir un límit en gigabytes a partir del qual els salts en el temps es desactivaran i la reproducció tornarà a la transmissió en directe. Tingueu en compte que, amb els salts en el temps en reproduir, un cop s'arribi a aquest límit no es podran tornar a fer salts en el temps fins que es reiniciï la transmissió."
 
 #. help: Timeshift - timeshiftdisklimit
 msgctxt "#30728"
 msgid "The disk space limit to use for the timeshift buffer in Gigabytes."
-msgstr ""
+msgstr "El límit d'espai de disc per a la memòria intermèdia dels salts en el temps, en gigabytes."
 
 # empty strings from id 30729 to 30739
 #. help info - Advanced
 #. help-category: advanced
 msgctxt "#30740"
 msgid "This category cotains advanced/expert settings"
-msgstr ""
+msgstr "Aquesta categoria conté la configuració avançada/per a experts"
 
 #. help: Advanced - prependoutline
 msgctxt "#30741"
@@ -1364,69 +1364,69 @@ msgstr "Per defecte, l'esquema argumental (descripció breu a Enigma2) no es mos
 #. help: Advanced - powerstatemode
 msgctxt "#30742"
 msgid "If this option is set to a value other than `Disabled` then the addon will send a Powerstate command to the set-top box when Kodi will be closed (or the addon will be deactivated): [B]Disabled[/B] No command sent when the addon exits; [B]Standby[/B] Send the standby command on exit; [B]Deep standby[/B] Send the deep standby command on exit. Note, the set-top box will not respond to Kodi after this command is sent; [B]Wakeup, then standby[/B] Similar to standby but first sends a wakeup command. Can be useful if you want to ensure all streams have stopped. Note: if you use CEC this could cause your TV to wake."
-msgstr ""
+msgstr "Si aquesta opció s'estableix a un valor diferent de `Inhabilitat`, el complement enviarà una ordre d'estat d'energia al descodificador quan es tanqui Kodi (o es desactivi el complement): [B]Inhabilitat[/B] No s'envia cap ordre quan surt el complement; [B]Repòs[/B] Envia l'ordre de repòs en sortir; [B]Repòs profund[/B] Envia l'ordre de repòs profund en sortir. Nota: el descodificador no respondrà a Kodi després d'enviar aquesta ordre; [B]Desperta i després repòs[/B] Semblant a repòs, però primer envia una ordre per despertar-lo. Pot ser útil si voleu assegurar-vos que s'han aturat totes les transmissions. Nota: si utilitzeu CEC, això podria encendre el televisor."
 
 #. help: Advanced - readtimeout
 msgctxt "#30743"
 msgid "The timemout to use when trying to read live streams. Default for live streams is 0. Default for for timeshifting is 10 seconds."
-msgstr ""
+msgstr "El temps d'espera per llegir les transmissions en directe. El valor per defecte per a les transmissions en directe és 0. El valor per defecte per als salts en el temps és de 10 segons."
 
 #. help: Advanced - streamreadchunksize
 msgctxt "#30744"
 msgid "The chunk size used by Kodi for streams. Default at 0 to leave it to Kodi to decide. Can be useful to set manually when viewing streams remotely where buffering can occur as PVR is optimised for a local network."
-msgstr ""
+msgstr "La mida dels trossos que Kodi utilitza per a les transmissions. Per defecte és 0 perquè ho decideixi Kodi. Pot ser útil establir-la manualment quan es miren transmissions remotes on es pot produir l'emplenament de la memòria intermèdia, ja que el PVR està optimitzat per a una xarxa local."
 
 #. help: Advanced - debugnormal
 msgctxt "#30745"
 msgid "Debug log statements will display for the addon even though debug logging may not be enabled in Kodi. Note that all debug log statements will display at NOTICE level."
-msgstr ""
+msgstr "Els missatges de registre de depuració del complement es mostraran encara que el registre de depuració no estigui habilitat a Kodi. Tingueu en compte que tots els missatges de depuració es mostraran amb el nivell NOTICE."
 
 #. help: Advanced - tracedebug
 msgctxt "#30746"
 msgid "Very detailed and verbose log statements will display in addition to standard debug statements. If enabled along with `Enable debug logging in normal mode` both trace and debug will display without debug logging enabled. In this case both debug and trace log statements will display at NOTICE level."
-msgstr ""
+msgstr "Es mostraran missatges de registre molt detallats a més dels missatges de depuració estàndard. Si s'habilita juntament amb `Habilita el registre de depuració en mode normal`, es mostraran tant la traça com la depuració sense tenir habilitat el registre de depuració. En aquest cas, tots els missatges de depuració i de traça es mostraran amb el nivell NOTICE."
 
 #. help: Advanced - ignoredebug
 msgctxt "#30747"
 msgid "Debug log statements will not be displayed for the addon even though debug logging is enabled in Kodi. This can be useful when trying to debug an issue in Kodi which is not addon related."
-msgstr ""
+msgstr "Els missatges de registre de depuració del complement no es mostraran encara que el registre de depuració estigui habilitat a Kodi. Pot ser útil quan s'intenta depurar un problema de Kodi que no està relacionat amb el complement."
 
 # empty strings from id 30748 to 30759
 #. help info - Backend
 #. help-category: backend
 msgctxt "#30760"
 msgid "This category contains information and settings on/about the Enigma2 STB."
-msgstr ""
+msgstr "Aquesta categoria conté informació i configuració sobre el descodificador Enigma2."
 
 #. help: Backend - webifversion
 msgctxt "#30761"
 msgid "webifversion"
-msgstr ""
+msgstr "webifversion"
 
 #. help: Backend - autotimertagintags
 msgctxt "#30762"
 msgid "autotimertagintags"
-msgstr ""
+msgstr "autotimertagintags"
 
 #. help: Backend - autotimernameintags
 msgctxt "#30763"
 msgid "autotimernameintags"
-msgstr ""
+msgstr "autotimernameintags"
 
 #. help: Backend - globalstartpaddingstb
 msgctxt "#30764"
 msgid "This value reflects the backend setting [B]Margin before recording[/B]. It will be applied to the start of all new regular timers created including those created from Autotimers. Note that if a padding/margin is set on an Autotimer it will be custom for that Autotimer and will override this value."
-msgstr ""
+msgstr "Aquest valor reflecteix l'opció del dorsal [B]Margin before recording[/B]. S'aplicarà a l'inici de tots els temporitzadors normals nous, inclosos els creats a partir d'AutoTimers. Tingueu en compte que, si s'estableix un marge en un AutoTimer, serà personalitzat per a aquell AutoTimer i substituirà aquest valor."
 
 #. help: Backend - globalendpaddingstb
 msgctxt "#30765"
 msgid "This value reflects the backend setting [B]Margin after recording[/B]. It will be applied to the end of all new regular timers created including those created from Autotimers. Note that if a padding/margin is set on an Autotimer it will be custom for that Autotimer and will override this value."
-msgstr ""
+msgstr "Aquest valor reflecteix l'opció del dorsal [B]Margin after recording[/B]. S'aplicarà al final de tots els temporitzadors normals nous, inclosos els creats a partir d'AutoTimers. Tingueu en compte que, si s'estableix un marge en un AutoTimer, serà personalitzat per a aquell AutoTimer i substituirà aquest valor."
 
 #. label: Backend - wakeonlanmac
 msgctxt "#30766"
 msgid "The MAC address of the Engima2 STB to be used for WoL (Wake On LAN)."
-msgstr ""
+msgstr "L'adreça MAC del descodificador Enigma2 que s'utilitzarà per a WoL (Wake-on-LAN)."
 
 #~ msgctxt "#30017"
 #~ msgid "Use only the DVB boxes' current recording path"
