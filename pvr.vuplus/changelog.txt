@@ -1,3 +1,6 @@
+v23.0.1
+- Fix fourth TV bouquet ("fourtvgroup") setting change not being applied
+
 23.0.0
 - Initial Kodi v23 Q release
 
