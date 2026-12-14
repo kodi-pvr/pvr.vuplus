@@ -1,3 +1,6 @@
+v22.3.8
+- Fix fourth TV bouquet ("fourtvgroup") setting change not being applied
+
 v22.3.7
 - Updated nlohmann-json from 3.6.1 to 3.12.0
 - Updated translations
