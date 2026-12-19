@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-12-10 01:07+0000\n"
+"PO-Revision-Date: 2026-12-15 03:18+0000\n"
 "Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-vuplus/ca_es/>\n"
 "Language: ca_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi's frontend for Enigma2 based set-top boxes"
@@ -609,7 +609,7 @@ msgstr "Exclou el bouquet de l'últim escaneig"
 #. label: EPG - skipinitialepg
 msgctxt "#30115"
 msgid "Skip Initial EPG Load"
-msgstr ""
+msgstr "Omet la càrrega inicial de la guia"
 
 #. label: General - channelandgroupupdatemode
 msgctxt "#30116"
@@ -1201,7 +1201,7 @@ msgstr "En dispositius Enigma2 antics, les actualitzacions de l'EPG poden afecta
 #. help: EPG - skipinitialepg
 msgctxt "#30669"
 msgid "Ignore the intial EPG load (now and next). Enabled by default to prevent crash issues on LibreElec/CoreElec."
-msgstr ""
+msgstr "Ignora la càrrega inicial de la guia (ara i a continuació). Habilitat per defecte per evitar bloquejos a LibreELEC/CoreELEC."
 
 # empty strings from id 30670 to 30679
 #. help info - Recordings
@@ -1317,7 +1317,7 @@ msgstr "Quina opció de salts en el temps voleu: [B]Inhabilitat[/B] Sense salts 
 #. help: Timeshift - timeshiftbufferpath
 msgctxt "#30722"
 msgid "The path used to store the timeshift buffer. The default is the `addon_data/pvr.vuplus` folder in userdata."
-msgstr ""
+msgstr "El camí on es desa la memòria intermèdia dels salts en el temps. Per defecte és la carpeta `addon_data/pvr.vuplus` de userdata."
 
 #. help: Timeshift - timeshiftEnabled
 msgctxt "#30723"
