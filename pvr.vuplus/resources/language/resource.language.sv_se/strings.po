@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-11-02 18:30+0000\n"
+"PO-Revision-Date: 2026-12-29 00:18+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-vuplus/sv_se/>\n"
 "Language: sv_se\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi's frontend for Enigma2 based set-top boxes"
@@ -607,7 +607,7 @@ msgstr "Exklusive senast genomsökta paket"
 #. label: EPG - skipinitialepg
 msgctxt "#30115"
 msgid "Skip Initial EPG Load"
-msgstr "Hoppa över första EPG-inläsningen"
+msgstr "Hoppa över första inläsningen av programguiden"
 
 #. label: General - channelandgroupupdatemode
 msgctxt "#30116"
@@ -893,7 +893,7 @@ msgstr "Spela in om EPG-titeln och alla beskrivningar skiljer sig åt"
 #. notification: Client
 msgctxt "#30514"
 msgid "Timeshift buffer path does not exist"
-msgstr "Sökvägen för Tidsskifte-buffert existerar inte"
+msgstr "Sökvägen för tidsförskjutningsbufferten finns inte"
 
 #. notification: Enigma2
 msgctxt "#30515"
@@ -1198,7 +1198,7 @@ msgstr "För äldre Enigma2-enheter kan EPG-uppdateringar påverka strömningskv
 #. help: EPG - skipinitialepg
 msgctxt "#30669"
 msgid "Ignore the intial EPG load (now and next). Enabled by default to prevent crash issues on LibreElec/CoreElec."
-msgstr "Ignorera den inledande EPG-inläsningen (nu och nästa). Aktiverad som standard för att förhindra kraschproblem på LibreElec/CoreElec."
+msgstr "Hoppa över den första inläsningen av programguiden (nu och nästa). Aktiverat som standard för att undvika krascher i LibreELEC/CoreELEC."
 
 # empty strings from id 30670 to 30679
 #. help info - Recordings
@@ -1314,7 +1314,7 @@ msgstr "Vilket alternativ för tidsförskjutning vill du ha: [B]Inaktiverad[/B] 
 #. help: Timeshift - timeshiftbufferpath
 msgctxt "#30722"
 msgid "The path used to store the timeshift buffer. The default is the `addon_data/pvr.vuplus` folder in userdata."
-msgstr "Den sökväg som används för att lagra tidsförskjutningsbufferten. Standard är mappen `addon_data/pvr.vuplus` i userdata."
+msgstr "Sökvägen där tidsförskjutningsbufferten lagras. Standard är mappen `addon_data/pvr.vuplus` i userdata."
 
 #. help: Timeshift - timeshiftEnabled
 msgctxt "#30723"
