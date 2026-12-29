@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-07-26 13:16+0000\n"
+"PO-Revision-Date: 2026-12-29 00:18+0000\n"
 "Last-Translator: Michal Várady <miko.vaji@gmail.com>\n"
 "Language-Team: Czech <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-vuplus/cs_cz/>\n"
 "Language: cs_cz\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.7.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi's frontend for Enigma2 based set-top boxes"
@@ -1197,7 +1197,7 @@ msgstr "U starších zařízení Enigma2 mohou aktualizace EPG ovlivnit kvalitu 
 #. help: EPG - skipinitialepg
 msgctxt "#30669"
 msgid "Ignore the intial EPG load (now and next). Enabled by default to prevent crash issues on LibreElec/CoreElec."
-msgstr ""
+msgstr "Ignorovat počáteční načtení EPG (nyní a následující pořad). Ve výchozím stavu je zapnuto, aby se předešlo pádům v LibreELEC/CoreELEC."
 
 #. help info - Recordings
 #. help-category: recordings
@@ -1311,7 +1311,7 @@ msgstr "Jakou volbu časového posunu chcete použít: [B]Zakázáno[/B] Žádn�
 #. help: Timeshift - timeshiftbufferpath
 msgctxt "#30722"
 msgid "The path used to store the timeshift buffer. The default is the `addon_data/pvr.vuplus` folder in userdata."
-msgstr ""
+msgstr "Cesta používaná k ukládání vyrovnávací paměti časového posunu. Výchozí je složka addon_data/pvr.vuplus v userdata."
 
 #. help: Timeshift - timeshiftEnabled
 msgctxt "#30723"
