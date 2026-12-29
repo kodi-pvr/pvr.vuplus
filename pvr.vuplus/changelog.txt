@@ -1,3 +1,6 @@
+v22.4.0
+- Add menu hooks (client specific settings and channel context menu) to select TV and radio bouquets from the set-top box instead of typing their names
+
 v22.3.8
 - Fix fourth TV bouquet ("fourtvgroup") setting change not being applied
 
